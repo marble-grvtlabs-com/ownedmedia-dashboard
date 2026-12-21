@@ -1327,6 +1327,14 @@
    "channel": "틱톡",
    "clicks": 10,
    "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 2,
+   "installs": 0
   }
  ]
 }
