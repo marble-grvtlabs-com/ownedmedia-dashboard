@@ -4154,7 +4154,7 @@
    "character": "가볍게 하루 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 2,
+   "total": 3,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
@@ -4163,13 +4163,22 @@
    "character": "가볍게 하루 한국",
    "platform": "인스타그램",
    "daily": null,
-   "total": 1,
+   "total": 4,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
   {
    "date": "2026-12-22",
    "character": "건강 한입 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 3,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-22",
+   "character": "건강 한입 일본",
    "platform": "인스타그램",
    "daily": null,
    "total": 2,
@@ -4199,8 +4208,8 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 20214,
-   "link_taps": 50,
+   "total": 20833,
+   "link_taps": 52,
    "source": "Graph API insights 10/28~"
   },
   {
@@ -4217,8 +4226,8 @@
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 44492,
-   "link_taps": 405,
+   "total": 44550,
+   "link_taps": 406,
    "source": "Graph API insights 10/28~"
   },
   {
@@ -4289,7 +4298,7 @@
    "character": "매일 조금 건강 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 0,
+   "total": 1,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
@@ -4299,6 +4308,15 @@
    "platform": "인스타그램",
    "daily": null,
    "total": 0,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-22",
+   "character": "몸 신호 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 1,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
