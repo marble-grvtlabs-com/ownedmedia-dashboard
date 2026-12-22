@@ -1330,6 +1330,14 @@
   },
   {
    "date": "2026-12-21",
+   "character": "1분 몸 공부 대만",
+   "media_source": "Social_vari_yifen_body",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
    "character": "1분 몸 공부 일본",
    "media_source": "Social_vari_ippun_karada",
    "channel": "유튜브",
@@ -1341,7 +1349,31 @@
    "character": "1분 몸 공부 한국",
    "media_source": "Social_vari_ilbun_mom",
    "channel": "유튜브",
-   "clicks": 3,
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "가볍게 하루 대만",
+   "media_source": "Social_vari_xiao_richang",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "가볍게 하루 일본",
+   "media_source": "Social_vari_yurukenko_biyori",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "건강 한입 대만",
+   "media_source": "Social_vari_health_bite_daily",
+   "channel": "유튜브",
+   "clicks": 2,
    "installs": 0
   },
   {
@@ -1349,7 +1381,7 @@
    "character": "건강봇",
    "media_source": "Social_ahealth_bot",
    "channel": "인스타그램",
-   "clicks": 3,
+   "clicks": 5,
    "installs": 0
   },
   {
@@ -1357,7 +1389,7 @@
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
-   "clicks": 1,
+   "clicks": 2,
    "installs": 0
   },
   {
@@ -1365,7 +1397,7 @@
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "틱톡",
-   "clicks": 4,
+   "clicks": 6,
    "installs": 0
   },
   {
@@ -1381,6 +1413,22 @@
    "character": "뇌해설",
    "media_source": "Social_pretty_health",
    "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "매일 조금 건강 대만",
+   "media_source": "Social_vari_yangsheng_yixia",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "몸 신호 대만",
+   "media_source": "Social_vari_body_xinhao",
+   "channel": "유튜브",
    "clicks": 2,
    "installs": 0
   },
@@ -1390,6 +1438,14 @@
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 1,
    "installs": 0
   }
  ]
