@@ -98,7 +98,7 @@
 
 
   // GROUPS:linkmap
-  const LINKMAP = {"김춘자": {"인스타그램": "chunja_ins", "유튜브": "chunja_yt", "틱톡": "chunja_tt", "채널 구분 전": "chunja"}, "김태식": {"인스타그램": "taesik_ins", "유튜브": "taesik_yt", "틱톡": "taesik_tt", "채널 구분 전": "taesik"}, "건강봇 한국": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "건강봇 일본": {"인스타그램": "ahealth_bot_jp_ins", "유튜브": "ahealth_bot_jp_yt"}, "건강봇 대만": {"인스타그램": "ahealth_bot_tw_ins", "유튜브": "ahealth_bot_tw_yt"}, "뼈톡 한국": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "뼈톡 일본": {"인스타그램": "bonetalk_jp_ins", "유튜브": "bonetalk_jp_yt"}, "뼈톡 대만": {"인스타그램": "bonetalk_tw_ins", "유튜브": "bonetalk_tw_yt"}, "뇌해설 한국": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}, "뇌해설 일본": {"인스타그램": "pretty_health_jp_ins", "유튜브": "pretty_health_jp_yt"}, "뇌해설 대만": {"인스타그램": "pretty_health_tw_ins", "유튜브": "pretty_health_tw_yt"}, "미자 할매 한국": {}, "미자 할매 일본": {}, "미자 할매 대만": {}, "1분 몸 공부 한국": {"유튜브": "ilbun_mom_yt"}, "1분 몸 공부 일본": {"유튜브": "ippun_karada_yt"}, "1분 몸 공부 대만": {"유튜브": "yifen_body_yt"}, "건강 한입 한국": {"유튜브": "haru_hanip_yt"}, "건강 한입 일본": {"유튜브": "karada_memo_yt"}, "건강 한입 대만": {"유튜브": "health_bite_daily_yt"}, "가볍게 하루 한국": {"유튜브": "oneuldo_gabyeopge_yt"}, "가볍게 하루 일본": {"유튜브": "yurukenko_biyori_yt"}, "가볍게 하루 대만": {"유튜브": "xiao_richang_yt"}, "시니어 건강 순위 한국": {}, "시니어 건강 순위 일본": {}, "시니어 건강 순위 대만": {}, "건강봇": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "의사샘 목·허리": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "20대 홈트": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}};
+  const LINKMAP = {"김춘자": {"인스타그램": "chunja_ins", "유튜브": "chunja_yt", "틱톡": "chunja_tt", "채널 구분 전": "chunja"}, "김태식": {"인스타그램": "taesik_ins", "유튜브": "taesik_yt", "틱톡": "taesik_tt", "채널 구분 전": "taesik"}, "건강봇 한국": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "건강봇 일본": {"인스타그램": "ahealth_bot_jp_ins", "유튜브": "ahealth_bot_jp_yt"}, "건강봇 대만": {"인스타그램": "ahealth_bot_tw_ins", "유튜브": "ahealth_bot_tw_yt"}, "뼈톡 한국": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "뼈톡 일본": {"인스타그램": "bonetalk_jp_ins", "유튜브": "bonetalk_jp_yt"}, "뼈톡 대만": {"인스타그램": "bonetalk_tw_ins", "유튜브": "bonetalk_tw_yt"}, "뇌해설 한국": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}, "뇌해설 일본": {"인스타그램": "pretty_health_jp_ins", "유튜브": "pretty_health_jp_yt"}, "뇌해설 대만": {"인스타그램": "pretty_health_tw_ins", "유튜브": "pretty_health_tw_yt"}, "미자 할매 한국": {}, "미자 할매 일본": {}, "미자 할매 대만": {}, "1분 몸 공부 한국": {"유튜브": "ilbun_mom_yt"}, "1분 몸 공부 일본": {"유튜브": "ippun_karada_yt"}, "1분 몸 공부 대만": {"유튜브": "yifen_body_yt"}, "건강 한입 한국": {"유튜브": "haru_hanip_yt"}, "건강 한입 일본": {"유튜브": "karada_memo_yt"}, "건강 한입 대만": {"유튜브": "health_bite_daily_yt"}, "가볍게 하루 한국": {"유튜브": "oneuldo_gabyeopge_yt"}, "가볍게 하루 일본": {"유튜브": "yurukenko_biyori_yt"}, "가볍게 하루 대만": {"유튜브": "xiao_richang_yt"}, "시니어 건강 순위 한국": {}, "시니어 건강 순위 일본": {}, "시니어 건강 순위 대만": {}, "옛 뇌해설 한국": {}, "옛 뇌해설 일본": {}, "옛 뇌해설 대만": {}, "옛 뼈톡 한국": {}, "옛 뼈톡 일본": {}, "옛 뼈톡 대만": {}, "옛 냉미남 한국": {}, "옛 냉미남 일본": {}, "옛 냉미남 대만": {}, "옛 베리 한국": {}, "옛 베리 일본": {}, "옛 베리 대만": {}, "건강봇": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "의사샘 목·허리": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "20대 홈트": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}};
   // /GROUPS:linkmap
   dash.calc('link_totals', {
     inputs: ['links'],
@@ -117,6 +117,51 @@
       }
       return out;
     },
+  });
+
+  // GROUPS:groupof
+  const GROUPOF = {"김춘자": "김춘자", "김태식": "김태식", "몽인턴": "몽인턴", "건강봇": "건강봇", "건강봇 한국": "건강봇", "건강봇 일본": "건강봇", "건강봇 대만": "건강봇", "의사샘 목·허리": "의사샘 목·허리", "뼈톡 한국": "의사샘 목·허리", "뼈톡 일본": "의사샘 목·허리", "뼈톡 대만": "의사샘 목·허리", "몸에 좋은 음식 노트": "몸에 좋은 음식 노트 (숨김)", "냉미남 한국": "몸에 좋은 음식 노트 (숨김)", "냉미남 일본": "몸에 좋은 음식 노트 (숨김)", "냉미남 대만": "몸에 좋은 음식 노트 (숨김)", "20대 홈트": "20대 홈트", "뇌해설 한국": "20대 홈트", "뇌해설 일본": "20대 홈트", "뇌해설 대만": "20대 홈트", "미자 할매": "미자 할매", "미자 할매 한국": "미자 할매", "미자 할매 일본": "미자 할매", "미자 할매 대만": "미자 할매", "매일 3분 홈트": "매일 3분 홈트 (숨김)", "몸 신호 한국": "매일 3분 홈트 (숨김)", "몸 신호 일본": "매일 3분 홈트 (숨김)", "몸 신호 대만": "매일 3분 홈트 (숨김)", "잠 잘 자는 집": "잠 잘 자는 집 (숨김)", "잠 한국": "잠 잘 자는 집 (숨김)", "잠 일본": "잠 잘 자는 집 (숨김)", "잠 대만": "잠 잘 자는 집 (숨김)", "1분 호흡": "1분 호흡", "1분 몸 공부 한국": "1분 호흡", "1분 몸 공부 일본": "1분 호흡", "1분 몸 공부 대만": "1분 호흡", "다이어트 요리": "다이어트 요리", "건강 한입 한국": "다이어트 요리", "건강 한입 일본": "다이어트 요리", "건강 한입 대만": "다이어트 요리", "30일 챌린지": "30일 챌린지", "가볍게 하루 한국": "30일 챌린지", "가볍게 하루 일본": "30일 챌린지", "가볍게 하루 대만": "30일 챌린지", "오늘의 다이어트 밥": "오늘의 다이어트 밥 (숨김)", "장 노트 일본": "오늘의 다이어트 밥 (숨김)", "장 노트 대만": "오늘의 다이어트 밥 (숨김)", "걷기 댄스": "걷기 댄스 (숨김)", "매일 조금 건강 일본": "걷기 댄스 (숨김)", "매일 조금 건강 대만": "걷기 댄스 (숨김)", "30일 챌린지 2": "30일 챌린지 2 (숨김)", "한 달 해 봤더니 한국": "30일 챌린지 2 (숨김)", "한 달 해 봤더니 일본": "30일 챌린지 2 (숨김)", "한 달 해 봤더니 대만": "30일 챌린지 2 (숨김)", "시니어 순위": "시니어 순위", "시니어 건강 순위 한국": "시니어 순위", "시니어 건강 순위 일본": "시니어 순위", "시니어 건강 순위 대만": "시니어 순위", "옛 뇌해설": "옛 뇌해설", "옛 뇌해설 한국": "옛 뇌해설", "옛 뇌해설 일본": "옛 뇌해설", "옛 뇌해설 대만": "옛 뇌해설", "옛 뼈톡": "옛 뼈톡", "옛 뼈톡 한국": "옛 뼈톡", "옛 뼈톡 일본": "옛 뼈톡", "옛 뼈톡 대만": "옛 뼈톡", "옛 냉미남": "옛 냉미남", "옛 냉미남 한국": "옛 냉미남", "옛 냉미남 일본": "옛 냉미남", "옛 냉미남 대만": "옛 냉미남", "옛 베리": "옛 베리", "옛 베리 한국": "옛 베리", "옛 베리 일본": "옛 베리", "옛 베리 대만": "옛 베리"};
+  // /GROUPS:groupof
+  // 12/23 마블 「링크 유입으로 그래서 얼마나 설치했는데?」: 맨 위 요약(전체·최근 7일·계정별·날짜별)
+  dash.calc('link_sum', {
+    inputs: ['links'],
+    title: '링크 유입 요약',
+    description: '모든 소개 링크의 누른 수·설치 수를 전체, 최근 7일, 계정 묶음별, 날짜별로 더한 값.',
+    fn: (links) => {
+      const days = Array.from(new Set(links.map((r) => r.date))).sort();
+      const end = days[days.length - 1] || '';
+      const d7 = new Date(Date.parse(end) - 6 * 86400000).toISOString().slice(0, 10);
+      const s = (rs, f) => d3.sum(rs, (r) => Number(r[f]) || 0);
+      const recent = links.filter((r) => r.date >= d7);
+      const by = Array.from(d3.group(links, (r) => GROUPOF[r.character] || r.character), ([name, rs]) => {
+        const rr = rs.filter((r) => r.date >= d7);
+        const inst = rs.filter((r) => Number(r.installs) > 0);
+        return {name, clicks: s(rs, 'clicks'), installs: s(rs, 'installs'), c7: s(rr, 'clicks'), i7: s(rr, 'installs'),
+          last_install: d3.max(inst, (r) => r.date) || null};
+      }).sort((a, b) => b.installs - a.installs || b.clicks - a.clicks);
+      const daily = days.slice(-14).map((d) => ({date: d, clicks: s(links.filter((r) => r.date === d), 'clicks'), installs: s(links.filter((r) => r.date === d), 'installs')}));
+      return [{start: days[0] || '', end, d7, clicks: s(links, 'clicks'), installs: s(links, 'installs'), c7: s(recent, 'clicks'), i7: s(recent, 'installs'), by, daily}];
+    },
+  });
+  dash.draw('linksum', (el) => {
+    const rows = rowsOf('link_sum');
+    if (!rows || !rows.length) { el.replaceChildren(); return; }
+    const o = rows[0];
+    const pct = (i, c) => c ? (i / c * 100).toFixed(1) + '%' : '—';
+    const md = (d) => d ? Number(d.slice(5, 7)) + '/' + Number(d.slice(8, 10)) : '—';
+    const tile = (lab, big, sub) => `<div class="om-lk"><div class="om-lk-name">${lab}</div><div class="om-lk-big">${big}</div><div class="om-acct-meta">${sub}</div></div>`;
+    const tiles = `<div class="om-lk-grid">${tile('전체 설치', num(o.installs) + '<small>명</small>', `${md(o.start)}~${md(o.end)} · 누른 ${num(o.clicks)}회 · 설치율 ${pct(o.installs, o.clicks)}`)}`
+      + `${tile('최근 7일 설치', num(o.i7) + '<small>명</small>', `${md(o.d7)}~${md(o.end)} · 누른 ${num(o.c7)}회 · 설치율 ${pct(o.i7, o.c7)}`)}`
+      + `${tile('설치 1명 넘은 계정', num(o.by.filter((r) => r.installs > 0).length) + '<small>개</small>', `링크가 걸린 계정 묶음 ${num(o.by.length)}개 중`)}</div>`;
+    const tr = o.by.map((r) => `<tr${r.installs ? '' : ' class="om-archived"'}><td><b>${r.name}</b></td><td class="num"><b>${num(r.installs)}</b></td><td class="num">${num(r.clicks)}</td><td class="num">${pct(r.installs, r.clicks)}</td><td class="num">${num(r.i7)} / ${num(r.c7)}</td><td class="num">${md(r.last_install)}</td></tr>`).join('');
+    const table = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">계정별 설치 (많은 순)</h2></div>`
+      + `<p class="om-note">설치 = 소개 링크를 누르고 앱을 깔아 처음 연 사람(앱스플라이어). 한·일·대가 링크 하나를 같이 쓰는 묶음은 합계로 보여요. 최근 7일은 「설치 / 누른 수」.</p>`
+      + `<div class="om-scroll"><table class="om-table"><thead><tr><th>계정</th><th class="num">설치</th><th class="num">누른 수</th><th class="num">설치율</th><th class="num">최근 7일</th><th class="num">마지막 설치</th></tr></thead><tbody>${tr}</tbody></table></div></section>`;
+    const mx = d3.max(o.daily, (r) => r.clicks) || 1;
+    const bars = o.daily.map((r) => `<div class="om-ld"><div class="om-ld-bar"><i style="height:${Math.round(r.clicks / mx * 100)}%"></i></div><b>${r.installs ? num(r.installs) : ''}</b><span>${md(r.date)}</span><small>${num(r.clicks)}</small></div>`).join('');
+    const daily = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">날짜별 누른 수·설치 (최근 14일)</h2></div>`
+      + `<p class="om-note">막대 = 그날 누른 수(아래 작은 숫자), 굵은 숫자 = 그날 설치. 앱스플라이어 숫자는 하루쯤 늦게 들어와요.</p><div class="om-ld-row">${bars}</div></section>`;
+    el.innerHTML = tiles + table + daily;
   });
 
   dash.calc('link_char', {
@@ -149,8 +194,8 @@
   });
 
   // GROUPS:chars
-  const CHARS = ["김춘자", "몽인턴", "김태식", "건강봇 한국", "건강봇 일본", "건강봇 대만", "뼈톡 한국", "뼈톡 일본", "뼈톡 대만", "뇌해설 한국", "뇌해설 일본", "뇌해설 대만", "미자 할매 한국", "미자 할매 일본", "미자 할매 대만", "1분 몸 공부 한국", "1분 몸 공부 일본", "1분 몸 공부 대만", "건강 한입 한국", "건강 한입 일본", "건강 한입 대만", "가볍게 하루 한국", "가볍게 하루 일본", "가볍게 하루 대만", "시니어 건강 순위 한국", "시니어 건강 순위 일본", "시니어 건강 순위 대만"];
-  const GROUP_COLOR = {"뼈톡 한국": "#FF9500", "뼈톡 일본": "#E0A800", "뼈톡 대만": "#FF6B3D", "뇌해설 한국": "#AF52DE", "뇌해설 일본": "#8E44AD", "뇌해설 대만": "#C77DFF", "미자 할매 한국": "#FF2D55", "미자 할매 일본": "#D63384", "미자 할매 대만": "#FF6482", "1분 몸 공부 한국": "#5856D6", "1분 몸 공부 일본": "#7D7AFF", "1분 몸 공부 대만": "#FF9F0A", "건강 한입 한국": "#FFCC00", "건강 한입 일본": "#A2845E", "건강 한입 대만": "#AC8E68", "가볍게 하루 한국": "#8E8E93", "가볍게 하루 일본": "#636366", "가볍게 하루 대만": "#FF3B30", "시니어 건강 순위 한국": "#AF52DE", "시니어 건강 순위 일본": "#BF5AF2", "시니어 건강 순위 대만": "#8944AB"};
+  const CHARS = ["김춘자", "몽인턴", "김태식", "건강봇 한국", "건강봇 일본", "건강봇 대만", "뼈톡 한국", "뼈톡 일본", "뼈톡 대만", "뇌해설 한국", "뇌해설 일본", "뇌해설 대만", "미자 할매 한국", "미자 할매 일본", "미자 할매 대만", "1분 몸 공부 한국", "1분 몸 공부 일본", "1분 몸 공부 대만", "건강 한입 한국", "건강 한입 일본", "건강 한입 대만", "가볍게 하루 한국", "가볍게 하루 일본", "가볍게 하루 대만", "시니어 건강 순위 한국", "시니어 건강 순위 일본", "시니어 건강 순위 대만", "옛 뇌해설 한국", "옛 뇌해설 일본", "옛 뇌해설 대만", "옛 뼈톡 한국", "옛 뼈톡 일본", "옛 뼈톡 대만", "옛 냉미남 한국", "옛 냉미남 일본", "옛 냉미남 대만", "옛 베리 한국", "옛 베리 일본", "옛 베리 대만"];
+  const GROUP_COLOR = {"뼈톡 한국": "#FF9500", "뼈톡 일본": "#E0A800", "뼈톡 대만": "#FF6B3D", "뇌해설 한국": "#AF52DE", "뇌해설 일본": "#8E44AD", "뇌해설 대만": "#C77DFF", "미자 할매 한국": "#FF2D55", "미자 할매 일본": "#D63384", "미자 할매 대만": "#FF6482", "1분 몸 공부 한국": "#5856D6", "1분 몸 공부 일본": "#7D7AFF", "1분 몸 공부 대만": "#FF9F0A", "건강 한입 한국": "#FFCC00", "건강 한입 일본": "#A2845E", "건강 한입 대만": "#AC8E68", "가볍게 하루 한국": "#8E8E93", "가볍게 하루 일본": "#636366", "가볍게 하루 대만": "#FF3B30", "시니어 건강 순위 한국": "#AF52DE", "시니어 건강 순위 일본": "#BF5AF2", "시니어 건강 순위 대만": "#8944AB", "옛 뇌해설 한국": "#AF52DE", "옛 뇌해설 일본": "#8E44AD", "옛 뇌해설 대만": "#C77DFF", "옛 뼈톡 한국": "#FF9500", "옛 뼈톡 일본": "#E0A800", "옛 뼈톡 대만": "#FF6B3D", "옛 냉미남 한국": "#30B0C7", "옛 냉미남 일본": "#3A7BD5", "옛 냉미남 대만": "#5AC8FA", "옛 베리 한국": "#8E8E93", "옛 베리 일본": "#636366", "옛 베리 대만": "#AEAEB2"};
   // /GROUPS:chars
   const PLAT = {'인스타그램': 'IG', '유튜브': 'YT', '틱톡': 'TT'};
   const num = d3.format(',');
@@ -385,7 +430,7 @@
   });
 
   // 묶음(뼈톡·냉미남 등) 편별 나라 비교 — 건강봇 표와 같은 모양
-  for (const [gk, gname] of [['bone', '뼈톡'], ['lover', '냉미남'], ['brain', '뇌해설'], ['mija', '미자 할매']]) {
+  for (const [gk, gname] of [['bone', '뼈톡'], ['lover', '냉미남'], ['brain', '뇌해설'], ['mija', '미자 할매'], ['old_brain', '옛 뇌해설'], ['old_bone', '옛 뼈톡'], ['old_lover', '옛 냉미남'], ['old_beri', '옛 베리']]) {
     dash.calc('eps_' + gk, {
       inputs: ['videos_latest'],
       title: gname + ' 편별 나라 비교',
