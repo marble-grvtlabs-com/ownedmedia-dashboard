@@ -82,15 +82,18 @@
     inputs: ['videos'],
     title: '영상별 최신 기록',
     description: '영상마다 가장 최근 기록의 조회수·좋아요·댓글·저장·공유, 올린 시각과 올린 지 며칠째인지.',
-    fn: (videos) => Array.from(d3.group(videos, (r) => r.video_key), ([video_key, rows]) => {
+    fn: (videos) => { const LASTREAD = d3.rollup(videos, (rs) => d3.max(rs, (r) => r.date), (r) => r.character + '|' + r.platform);
+      return Array.from(d3.group(videos, (r) => r.video_key), ([video_key, rows]) => {
       const last = rows.slice().sort((a, b) => a.date.localeCompare(b.date)).pop();
+      // 12/23 마블 「지금 이 계정에 떠있는 영상만」: 그 계정·플랫폼 마지막 수집에 안 보인 영상(삭제·비공개)은 gone
+      const gone = last.date < LASTREAD.get(last.character + '|' + last.platform);
       return {video_key, title: last.title, character: last.character, platform: last.platform, url: last.url, posted: last.posted,
         age_days: Math.round((Date.parse(last.date) - Date.parse(last.posted)) / 86400000),
         views: Number(last.views), likes: last.likes == null ? null : Number(last.likes),
         comments: last.comments == null ? null : Number(last.comments),
         saves: last.saves == null ? null : Number(last.saves), shares: last.shares == null ? null : Number(last.shares),
-        posted_at: last.posted_at || last.posted, archived: !!last.archived};
-    }).sort((a, b) => (a.archived - b.archived) || b.views - a.views),
+        posted_at: last.posted_at || last.posted, archived: !!last.archived, gone};
+    }).filter((r) => !r.gone).sort((a, b) => (a.archived - b.archived) || b.views - a.views); },
   });
 
 
