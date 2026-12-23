@@ -79,10 +79,10 @@
   });
 
   dash.calc('videos_latest', {
-    inputs: ['videos'],
+    inputs: ['videos', 'accounts'],
     title: '영상별 최신 기록',
     description: '영상마다 가장 최근 기록의 조회수·좋아요·댓글·저장·공유, 올린 시각과 올린 지 며칠째인지.',
-    fn: (videos) => { const LASTREAD = d3.rollup(videos, (rs) => d3.max(rs, (r) => r.date), (r) => r.character + '|' + r.platform);
+    fn: (videos, accounts) => { const LASTREAD = d3.rollup([...videos, ...(accounts || [])], (rs) => d3.max(rs, (r) => r.date), (r) => r.character + '|' + r.platform);
       return Array.from(d3.group(videos, (r) => r.video_key), ([video_key, rows]) => {
       const last = rows.slice().sort((a, b) => a.date.localeCompare(b.date)).pop();
       // 12/23 마블 「지금 이 계정에 떠있는 영상만」: 그 계정·플랫폼 마지막 수집에 안 보인 영상(삭제·비공개)은 gone
