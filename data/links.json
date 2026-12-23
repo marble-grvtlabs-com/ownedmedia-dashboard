@@ -1519,6 +1519,38 @@
    "channel": "인스타그램",
    "clicks": 2,
    "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "1분 몸 공부 대만",
+   "media_source": "Social_vari_yifen_body",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_ippun_karada",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "1분 몸 공부 한국",
+   "media_source": "Social_vari_ilbun_mom",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 4,
+   "installs": 0
   }
  ]
 }
