@@ -186,7 +186,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "냉미남",
+   "character": "몸에 좋은 음식 노트",
    "media_source": "Social_ahealth_lover",
    "channel": "유튜브",
    "clicks": 10,
@@ -194,7 +194,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "냉미남",
+   "character": "몸에 좋은 음식 노트",
    "media_source": "Social_ahealth_lover",
    "channel": "인스타그램",
    "clicks": 3,
@@ -202,7 +202,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "냉미남",
+   "character": "몸에 좋은 음식 노트",
    "media_source": "Social_ahealth_lover",
    "channel": "틱톡",
    "clicks": 1,
@@ -210,7 +210,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
    "clicks": 11,
@@ -218,7 +218,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 3,
@@ -226,7 +226,7 @@
   },
   {
    "date": "2026-11-21",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "틱톡",
    "clicks": 1,
@@ -266,6 +266,22 @@
   },
   {
    "date": "2026-11-23",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "유튜브",
+   "clicks": 10,
+   "installs": 0
+  },
+  {
+   "date": "2026-11-23",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 26,
+   "installs": 0
+  },
+  {
+   "date": "2026-11-23",
    "character": "건강봇",
    "media_source": "Social_ahealth_bot",
    "channel": "유튜브",
@@ -290,7 +306,7 @@
   },
   {
    "date": "2026-11-23",
-   "character": "냉미남",
+   "character": "몸에 좋은 음식 노트",
    "media_source": "Social_ahealth_lover",
    "channel": "인스타그램",
    "clicks": 27,
@@ -298,23 +314,7 @@
   },
   {
    "date": "2026-11-23",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "유튜브",
-   "clicks": 10,
-   "installs": 0
-  },
-  {
-   "date": "2026-11-23",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 26,
-   "installs": 0
-  },
-  {
-   "date": "2026-11-23",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 24,
@@ -682,6 +682,14 @@
   },
   {
    "date": "2026-12-08",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
    "character": "건강 한입 일본",
    "media_source": "Social_vari_karada_memo",
    "channel": "유튜브",
@@ -718,14 +726,6 @@
    "media_source": "Social_chunja",
    "channel": "틱톡",
    "clicks": 4,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-08",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 1,
    "installs": 0
   },
   {
@@ -786,7 +786,7 @@
   },
   {
    "date": "2026-12-09",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 1,
@@ -850,7 +850,7 @@
   },
   {
    "date": "2026-12-12",
-   "character": "냉미남",
+   "character": "몸에 좋은 음식 노트",
    "media_source": "Social_ahealth_lover",
    "channel": "인스타그램",
    "clicks": 1,
@@ -930,6 +930,14 @@
   },
   {
    "date": "2026-12-16",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
    "character": "가볍게 하루 한국",
    "media_source": "Social_vari_oneuldo_gabyeopge",
    "channel": "유튜브",
@@ -986,30 +994,6 @@
   },
   {
    "date": "2026-12-16",
-   "character": "냉미남",
-   "media_source": "Social_ahealth_lover",
-   "channel": "유튜브",
-   "clicks": 4,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-16",
-   "character": "냉미남",
-   "media_source": "Social_ahealth_lover",
-   "channel": "인스타그램",
-   "clicks": 1,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-16",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 1,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-16",
    "character": "몸 신호 한국",
    "media_source": "Social_vari_mom_signal",
    "channel": "유튜브",
@@ -1018,7 +1002,23 @@
   },
   {
    "date": "2026-12-16",
-   "character": "뼈톡",
+   "character": "몸에 좋은 음식 노트",
+   "media_source": "Social_ahealth_lover",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "character": "몸에 좋은 음식 노트",
+   "media_source": "Social_ahealth_lover",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
    "clicks": 4,
@@ -1026,7 +1026,7 @@
   },
   {
    "date": "2026-12-16",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 1,
@@ -1054,6 +1054,22 @@
    "media_source": "Social_vari_ilbun_mom",
    "channel": "유튜브",
    "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "유튜브",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 1,
    "installs": 0
   },
   {
@@ -1130,38 +1146,6 @@
   },
   {
    "date": "2026-12-17",
-   "character": "냉미남",
-   "media_source": "Social_ahealth_lover",
-   "channel": "유튜브",
-   "clicks": 12,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-17",
-   "character": "냉미남",
-   "media_source": "Social_ahealth_lover",
-   "channel": "인스타그램",
-   "clicks": 1,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-17",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "유튜브",
-   "clicks": 8,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-17",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 1,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-17",
    "character": "매일 조금 건강 대만",
    "media_source": "Social_vari_yangsheng_yixia",
    "channel": "유튜브",
@@ -1202,7 +1186,23 @@
   },
   {
    "date": "2026-12-17",
-   "character": "뼈톡",
+   "character": "몸에 좋은 음식 노트",
+   "media_source": "Social_ahealth_lover",
+   "channel": "유튜브",
+   "clicks": 12,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "몸에 좋은 음식 노트",
+   "media_source": "Social_ahealth_lover",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
    "clicks": 12,
@@ -1210,7 +1210,7 @@
   },
   {
    "date": "2026-12-17",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 1,
@@ -1354,6 +1354,14 @@
   },
   {
    "date": "2026-12-21",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
    "character": "가볍게 하루 대만",
    "media_source": "Social_vari_xiao_richang",
    "channel": "유튜브",
@@ -1402,22 +1410,6 @@
   },
   {
    "date": "2026-12-21",
-   "character": "냉미남",
-   "media_source": "Social_ahealth_lover",
-   "channel": "인스타그램",
-   "clicks": 11,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-21",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 5,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-21",
    "character": "매일 조금 건강 대만",
    "media_source": "Social_vari_yangsheng_yixia",
    "channel": "유튜브",
@@ -1434,7 +1426,15 @@
   },
   {
    "date": "2026-12-21",
-   "character": "뼈톡",
+   "character": "몸에 좋은 음식 노트",
+   "media_source": "Social_ahealth_lover",
+   "channel": "인스타그램",
+   "clicks": 11,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 8,
@@ -1454,6 +1454,22 @@
    "media_source": "Social_vari_ippun_karada",
    "channel": "유튜브",
    "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 2,
    "installs": 0
   },
   {
@@ -1490,23 +1506,7 @@
   },
   {
    "date": "2026-12-22",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "유튜브",
-   "clicks": 2,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-22",
-   "character": "뇌해설",
-   "media_source": "Social_pretty_health",
-   "channel": "인스타그램",
-   "clicks": 2,
-   "installs": 0
-  },
-  {
-   "date": "2026-12-22",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
    "clicks": 3,
@@ -1514,7 +1514,7 @@
   },
   {
    "date": "2026-12-22",
-   "character": "뼈톡",
+   "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 2,
