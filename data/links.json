@@ -1583,6 +1583,30 @@
    "channel": "틱톡",
    "clicks": 4,
    "installs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 2,
+   "installs": 0
   }
  ]
 }
