@@ -185,14 +185,13 @@
       });
       const etc = old.filter((r) => !Object.values(G).includes(r.geo));
       if (etc.length) rows.push(`<tr><td>그 외 나라</td><td></td>${td(etc, 'clicks')}${td(etc, 'installs')}<td></td><td></td><td></td></tr>`);
-      const us = d3.sum(etc.filter((r) => r.geo === 'US'), (r) => Number(r.clicks));
       return `<table class="om-table om-lt-in"><thead><tr><th rowspan="2">나라</th><th rowspan="2" class="num">인스타·틱톡<br>프로필 방문</th><th colspan="2" class="num">지난 링크<br>(누른 사람 위치)</th><th colspan="2" class="num">12/28부터 새 링크<br>(계정별)</th><th rowspan="2">링크</th></tr><tr><th class="num">클릭</th><th class="num">설치</th><th class="num">클릭</th><th class="num">설치</th></tr></thead><tbody>${rows.join('')}</tbody></table>`
-        + `<p class="om-note">12/28 전에는 세 나라 링크가 한 이름표를 써서, 어느 계정에서 눌렀는지는 모르고 누른 사람의 위치만 알 수 있어요.${us ? ` 그 외 나라 중 미국 ${num(us)}번은 사람이 아니라 자동 확인 클릭으로 추정해요.` : ''}</p>`;
+        + `<p class="om-note">12/28 전에는 세 나라 링크가 한 이름표를 써서, 어느 계정에서 눌렀는지는 모르고 누른 사람의 위치만 알 수 있어요.</p>`;
     };
     const detail = (name) => {
       const ls = links.filter((r) => grp(r.character) === name);
       const members = Array.from(new Set([...Object.keys(LINKMAP), ...ls.map((r) => r.character)])).filter((c) => grp(c) === name);
-      const gs = (rowsOf('link_geo') || []).filter((r) => r.character === name);
+      const gs = (rowsOf('link_geo') || []).filter((r) => r.character === name && r.geo !== 'US');
       if (gs.length) return geoDetail(name, gs, members);
       const order = {'': 0, '한국': 1, '일본': 2, '대만': 3};
       const shared = members.includes(name) && members.some((c) => cty(c));
@@ -225,7 +224,7 @@
     const add = (f) => d3.sum(idle, (r) => r[f] || 0);
     const idleLine = idle.length ? `<tr class="om-lt-row om-lt-idle"><td><button type="button" class="om-lt-btn" data-acc="__idle" aria-expanded="${idleOn}"><i></i>쉬는 계정 ${idle.length}개</button></td>`
       + `<td class="num om-lt-key">${n0(add('installs'))}</td><td class="num">${n0(add('i7'))}</td><td class="num">${n0(add('clicks'))}</td><td class="num">${n0(add('c7'))}</td><td class="num">${n0(add('visits'))}</td><td class="num">—</td></tr>` + (idleOn ? idle.map(line).join('') : '') : '';
-    const table = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">계정별 링크 유입</h2></div><p class="om-note">설치 많은 순이에요. 계정 이름을 누르면 나라·채널별로 펼쳐져요.</p>`
+    const table = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">계정별 링크 유입</h2></div><p class="om-note">설치 많은 순이에요. 계정 이름을 누르면 나라·채널별로 펼쳐져요. 미국 클릭은 자동 확인으로 추정해 뺐어요.</p>`
       + `<div class="om-scroll"><table class="om-table om-lt"><thead><tr><th>계정</th><th class="num">설치</th><th class="num">최근 7일 설치</th><th class="num">클릭</th><th class="num">최근 7일 클릭</th><th class="num">프로필 방문</th><th class="num">마지막 설치</th></tr></thead><tbody>${live.map(line).join('')}${idleLine}</tbody></table></div></section>`;
     const mx = d3.max(o.daily, (r) => r.installs) || 1;
     const bars = o.daily.map((r) => `<div class="om-ld"><b>${r.installs ? num(r.installs) : ''}</b><div class="om-ld-bar"><i style="height:${Math.round(r.installs / mx * 100)}%"></i></div><span>${md(r.date)}</span></div>`).join('');
