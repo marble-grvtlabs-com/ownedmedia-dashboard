@@ -2053,6 +2053,22 @@
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-28",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-28",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "유튜브",
    "clicks": 1,
    "installs": 0
   },
