@@ -98,7 +98,7 @@
 
 
   // GROUPS:linkmap
-  const LINKMAP = {"김춘자": {"인스타그램": "chunja_ins", "유튜브": "chunja_yt", "틱톡": "chunja_tt", "채널 구분 전": "chunja"}, "김태식": {"인스타그램": "taesik_ins", "유튜브": "taesik_yt", "틱톡": "taesik_tt", "채널 구분 전": "taesik"}, "건강봇 한국": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "건강봇 일본": {"인스타그램": "ahealth_bot_jp_ins", "유튜브": "ahealth_bot_jp_yt"}, "건강봇 대만": {"인스타그램": "ahealth_bot_tw_ins", "유튜브": "ahealth_bot_tw_yt"}, "뼈톡 한국": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "뼈톡 일본": {"인스타그램": "bonetalk_jp_ins", "유튜브": "bonetalk_jp_yt"}, "뼈톡 대만": {"인스타그램": "bonetalk_tw_ins", "유튜브": "bonetalk_tw_yt"}, "뇌해설 한국": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}, "뇌해설 일본": {"인스타그램": "pretty_health_jp_ins", "유튜브": "pretty_health_jp_yt"}, "뇌해설 대만": {"인스타그램": "pretty_health_tw_ins", "유튜브": "pretty_health_tw_yt"}, "미자 할매 한국": {}, "미자 할매 일본": {}, "미자 할매 대만": {}, "1분 몸 공부 한국": {"유튜브": "ilbun_mom_yt"}, "1분 몸 공부 일본": {"유튜브": "ippun_karada_yt"}, "1분 몸 공부 대만": {"유튜브": "yifen_body_yt"}, "건강 한입 한국": {"유튜브": "haru_hanip_yt"}, "건강 한입 일본": {"유튜브": "karada_memo_yt"}, "건강 한입 대만": {"유튜브": "health_bite_daily_yt"}, "가볍게 하루 한국": {"유튜브": "oneuldo_gabyeopge_yt"}, "가볍게 하루 일본": {"유튜브": "yurukenko_biyori_yt"}, "가볍게 하루 대만": {"유튜브": "xiao_richang_yt"}, "한 달 해 봤더니 한국": {}, "한 달 해 봤더니 일본": {}, "한 달 해 봤더니 대만": {}, "시니어 건강 순위 한국": {}, "시니어 건강 순위 일본": {}, "시니어 건강 순위 대만": {}, "옛 뇌해설 한국": {}, "옛 뇌해설 일본": {}, "옛 뇌해설 대만": {}, "옛 뼈톡 한국": {}, "옛 뼈톡 일본": {}, "옛 뼈톡 대만": {}, "옛 냉미남 한국": {}, "옛 냉미남 일본": {}, "옛 냉미남 대만": {}, "옛 베리 한국": {}, "옛 베리 일본": {}, "옛 베리 대만": {}, "건강봇": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "의사샘 목·허리": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "20대 홈트": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}};
+  const LINKMAP = {"김춘자": {"인스타그램": "chunja_ins", "유튜브": "chunja_yt", "틱톡": "chunja_tt", "채널 구분 전": "chunja"}, "김태식": {"인스타그램": "taesik_ins", "유튜브": "taesik_yt", "틱톡": "taesik_tt", "채널 구분 전": "taesik"}, "건강봇 한국": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "건강봇 일본": {"인스타그램": "ahealth_bot_jp_ins", "유튜브": "ahealth_bot_jp_yt"}, "건강봇 대만": {"인스타그램": "ahealth_bot_tw_ins", "유튜브": "ahealth_bot_tw_yt"}, "뼈톡 한국": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "뼈톡 일본": {"인스타그램": "bonetalk_jp_ins", "유튜브": "bonetalk_jp_yt"}, "뼈톡 대만": {"인스타그램": "bonetalk_tw_ins", "유튜브": "bonetalk_tw_yt"}, "뇌해설 한국": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}, "뇌해설 일본": {"인스타그램": "pretty_health_jp_ins", "유튜브": "pretty_health_jp_yt"}, "뇌해설 대만": {"인스타그램": "pretty_health_tw_ins", "유튜브": "pretty_health_tw_yt"}, "미자 할매 한국": {"유튜브": "fit_mija82_kr_yt", "인스타그램": "fit_mija82_kr_ins"}, "미자 할매 일본": {"유튜브": "fit_mija82_jp_yt"}, "미자 할매 대만": {"유튜브": "fit_mija82_tw_yt"}, "1분 몸 공부 한국": {"유튜브": "ilbun_mom_yt"}, "1분 몸 공부 일본": {"유튜브": "ippun_karada_yt"}, "1분 몸 공부 대만": {"유튜브": "yifen_body_yt"}, "건강 한입 한국": {"유튜브": "haru_hanip_yt"}, "건강 한입 일본": {"유튜브": "karada_memo_yt"}, "건강 한입 대만": {"유튜브": "health_bite_daily_yt"}, "가볍게 하루 한국": {"유튜브": "oneuldo_gabyeopge_yt"}, "가볍게 하루 일본": {"유튜브": "yurukenko_biyori_yt"}, "가볍게 하루 대만": {"유튜브": "xiao_richang_yt"}, "한 달 해 봤더니 한국": {"유튜브": "handal_haebwatni_yt"}, "한 달 해 봤더니 일본": {"유튜브": "ikkagetsu_yattemita_yt"}, "한 달 해 봤더니 대만": {"유튜브": "tiaozhan_yigeyue_yt"}, "시니어 건강 순위 한국": {"유튜브": "?pid=Social_vari_senior_rank_kr&c=bio&af_channel=youtube"}, "시니어 건강 순위 일본": {"유튜브": "?pid=Social_vari_senior_rank_jp&c=bio&af_channel=youtube"}, "시니어 건강 순위 대만": {"유튜브": "?pid=Social_vari_senior_rank_tw&c=bio&af_channel=youtube"}, "옛 뇌해설 한국": {}, "옛 뇌해설 일본": {}, "옛 뇌해설 대만": {}, "옛 뼈톡 한국": {}, "옛 뼈톡 일본": {}, "옛 뼈톡 대만": {}, "옛 냉미남 한국": {}, "옛 냉미남 일본": {}, "옛 냉미남 대만": {}, "옛 베리 한국": {}, "옛 베리 일본": {}, "옛 베리 대만": {}, "건강봇": {"인스타그램": "ahealth_bot_ins", "유튜브": "ahealth_bot_yt"}, "의사샘 목·허리": {"인스타그램": "bonetalk_ins", "유튜브": "bonetalk_yt", "틱톡": "bonetalk_tt"}, "20대 홈트": {"인스타그램": "pretty_health_ins", "유튜브": "pretty_health_yt"}, "미자 할매": {"유튜브": "fit_mija82_kr_yt", "인스타그램": "fit_mija82_kr_ins"}};
   // /GROUPS:linkmap
   dash.calc('link_totals', {
     inputs: ['links'],
@@ -111,7 +111,7 @@
         const slug = LINKMAP[ch][channel];
         if (!slug && !rs.length) continue;
         const lastDate = d3.max(rs, (r) => r.date) || null;
-        out.push({character: ch, channel, link: slug ? 'ahealth.onelink.me/0mmS/' + slug : '',
+        out.push({character: ch, channel, link: slug ? 'ahealth.onelink.me/0mmS' + (slug[0] === '?' ? '' : '/') + slug : '',
           clicks: d3.sum(rs, (r) => Number(r.clicks)), installs: d3.sum(rs, (r) => Number(r.installs)),
           last_date: lastDate, last_clicks: lastDate ? d3.sum(rs.filter((r) => r.date === lastDate), (r) => Number(r.clicks)) : 0});
       }
@@ -119,6 +119,11 @@
     },
   });
 
+  // 화면에 보이는 계정 이름(데이터 키 → 지금 이름)
+  // GROUPS:disp
+  const DISP = {"뼈톡 한국": "의사샘 목·허리 한국", "뼈톡 일본": "의사샘 목·허리 일본", "뼈톡 대만": "의사샘 목·허리 대만", "냉미남 한국": "몸에 좋은 음식 노트 한국", "냉미남 일본": "몸에 좋은 음식 노트 일본", "냉미남 대만": "몸에 좋은 음식 노트 대만", "뇌해설 한국": "20대 홈트 한국", "뇌해설 일본": "20대 홈트 일본", "뇌해설 대만": "20대 홈트 대만", "미자 할매 한국": "미자 할매 한국", "미자 할매 일본": "미자 할매 일본", "미자 할매 대만": "미자 할매 대만", "몸 신호 한국": "매일 3분 홈트 한국", "몸 신호 일본": "매일 3분 홈트 일본", "몸 신호 대만": "매일 3분 홈트 대만", "잠 한국": "잠 잘 자는 집 한국", "잠 일본": "잠 잘 자는 집 일본", "잠 대만": "잠 잘 자는 집 대만", "1분 몸 공부 한국": "1분 호흡 한국", "1분 몸 공부 일본": "1분 호흡 일본", "1분 몸 공부 대만": "1분 호흡 대만", "건강 한입 한국": "다이어트 요리 한국", "건강 한입 일본": "다이어트 요리 일본", "건강 한입 대만": "다이어트 요리 대만", "가볍게 하루 한국": "30일 챌린지 한국", "가볍게 하루 일본": "30일 챌린지 일본", "가볍게 하루 대만": "30일 챌린지 대만", "장 노트 일본": "오늘의 다이어트 밥 일본", "장 노트 대만": "오늘의 다이어트 밥 대만", "매일 조금 건강 일본": "걷기 댄스 일본", "매일 조금 건강 대만": "걷기 댄스 대만", "한 달 해 봤더니 한국": "30일 챌린지 2 한국", "한 달 해 봤더니 일본": "30일 챌린지 2 일본", "한 달 해 봤더니 대만": "30일 챌린지 2 대만", "시니어 건강 순위 한국": "시니어 순위 한국", "시니어 건강 순위 일본": "시니어 순위 일본", "시니어 건강 순위 대만": "시니어 순위 대만", "옛 뇌해설 한국": "옛 뇌해설 한국", "옛 뇌해설 일본": "옛 뇌해설 일본", "옛 뇌해설 대만": "옛 뇌해설 대만", "옛 뼈톡 한국": "옛 뼈톡 한국", "옛 뼈톡 일본": "옛 뼈톡 일본", "옛 뼈톡 대만": "옛 뼈톡 대만", "옛 냉미남 한국": "옛 냉미남 한국", "옛 냉미남 일본": "옛 냉미남 일본", "옛 냉미남 대만": "옛 냉미남 대만", "옛 베리 한국": "옛 베리 한국", "옛 베리 일본": "옛 베리 일본", "옛 베리 대만": "옛 베리 대만"};
+  // /GROUPS:disp
+  const dispOf = (c) => DISP[c] || c;
   // GROUPS:groupof
   const GROUPOF = {"김춘자": "김춘자", "김태식": "김태식", "몽인턴": "몽인턴", "건강봇": "건강봇", "건강봇 한국": "건강봇", "건강봇 일본": "건강봇", "건강봇 대만": "건강봇", "의사샘 목·허리": "의사샘 목·허리", "뼈톡 한국": "의사샘 목·허리", "뼈톡 일본": "의사샘 목·허리", "뼈톡 대만": "의사샘 목·허리", "몸에 좋은 음식 노트": "몸에 좋은 음식 노트 (숨김)", "냉미남 한국": "몸에 좋은 음식 노트 (숨김)", "냉미남 일본": "몸에 좋은 음식 노트 (숨김)", "냉미남 대만": "몸에 좋은 음식 노트 (숨김)", "20대 홈트": "20대 홈트", "뇌해설 한국": "20대 홈트", "뇌해설 일본": "20대 홈트", "뇌해설 대만": "20대 홈트", "미자 할매": "미자 할매", "미자 할매 한국": "미자 할매", "미자 할매 일본": "미자 할매", "미자 할매 대만": "미자 할매", "매일 3분 홈트": "매일 3분 홈트 (숨김)", "몸 신호 한국": "매일 3분 홈트 (숨김)", "몸 신호 일본": "매일 3분 홈트 (숨김)", "몸 신호 대만": "매일 3분 홈트 (숨김)", "잠 잘 자는 집": "잠 잘 자는 집 (숨김)", "잠 한국": "잠 잘 자는 집 (숨김)", "잠 일본": "잠 잘 자는 집 (숨김)", "잠 대만": "잠 잘 자는 집 (숨김)", "1분 호흡": "1분 호흡", "1분 몸 공부 한국": "1분 호흡", "1분 몸 공부 일본": "1분 호흡", "1분 몸 공부 대만": "1분 호흡", "다이어트 요리": "다이어트 요리", "건강 한입 한국": "다이어트 요리", "건강 한입 일본": "다이어트 요리", "건강 한입 대만": "다이어트 요리", "30일 챌린지": "30일 챌린지", "가볍게 하루 한국": "30일 챌린지", "가볍게 하루 일본": "30일 챌린지", "가볍게 하루 대만": "30일 챌린지", "오늘의 다이어트 밥": "오늘의 다이어트 밥 (숨김)", "장 노트 일본": "오늘의 다이어트 밥 (숨김)", "장 노트 대만": "오늘의 다이어트 밥 (숨김)", "걷기 댄스": "걷기 댄스 (숨김)", "매일 조금 건강 일본": "걷기 댄스 (숨김)", "매일 조금 건강 대만": "걷기 댄스 (숨김)", "30일 챌린지 2": "30일 챌린지 2", "한 달 해 봤더니 한국": "30일 챌린지 2", "한 달 해 봤더니 일본": "30일 챌린지 2", "한 달 해 봤더니 대만": "30일 챌린지 2", "시니어 순위": "시니어 순위", "시니어 건강 순위 한국": "시니어 순위", "시니어 건강 순위 일본": "시니어 순위", "시니어 건강 순위 대만": "시니어 순위", "옛 뇌해설": "옛 뇌해설", "옛 뇌해설 한국": "옛 뇌해설", "옛 뇌해설 일본": "옛 뇌해설", "옛 뇌해설 대만": "옛 뇌해설", "옛 뼈톡": "옛 뼈톡", "옛 뼈톡 한국": "옛 뼈톡", "옛 뼈톡 일본": "옛 뼈톡", "옛 뼈톡 대만": "옛 뼈톡", "옛 냉미남": "옛 냉미남", "옛 냉미남 한국": "옛 냉미남", "옛 냉미남 일본": "옛 냉미남", "옛 냉미남 대만": "옛 냉미남", "옛 베리": "옛 베리", "옛 베리 한국": "옛 베리", "옛 베리 일본": "옛 베리", "옛 베리 대만": "옛 베리"};
   // /GROUPS:groupof
@@ -472,7 +477,7 @@
       if (r.archived) { const tag = document.createElement('span'); tag.className = 'om-paused'; tag.textContent = '보관됨'; t.append(' ', tag); }
       const c = td(null);
       const dot = document.createElement('span'); dot.className = 'om-dot'; dot.style.background = colorOf(r.character);
-      c.append(dot, r.character);
+      c.append(dot, dispOf(r.character));
       td(r.platform);
       td(when(r.posted_at));
       for (const k of ['likes', 'comments', 'saves', 'shares']) td(r[k] == null ? '—' : num(r[k]), 'num');
@@ -506,7 +511,7 @@
       const nm = document.createElement('div'); nm.className = 'om-lk-name';
       const chip = document.createElement('span'); chip.className = 'om-chip'; chip.textContent = CHAN_CHIP[r.channel];
       nm.append(chip, r.channel);
-      const url = document.createElement(r.link ? 'a' : 'div'); url.className = 'om-lk-url'; url.textContent = r.link || '링크 없음';
+      const url = document.createElement(r.link ? 'a' : 'div'); url.className = 'om-lk-url'; url.textContent = r.link || (r.clicks ? '주소 기록 없음' : '링크 없음');
       if (r.link) { url.href = 'https://' + r.link; url.target = '_blank'; url.rel = 'noopener'; }
       const big = document.createElement('div'); big.className = 'om-lk-big'; big.textContent = num(r.clicks);
       const u = document.createElement('small'); u.textContent = '클릭'; big.append(u);
@@ -556,7 +561,7 @@
       td(when(r.date));
       const c = td('');
       const dot = document.createElement('span'); dot.className = 'om-dot'; dot.style.background = colorOf(r.character);
-      c.append(dot, r.character);
+      c.append(dot, dispOf(r.character));
       const chn = td(r.channel);
       if (r.date <= '2026-11-12') { const tag = document.createElement('span'); tag.className = 'om-paused'; tag.textContent = '시험 포함'; chn.append(' ', tag); }
       td(num(r.clicks), 'num'); td(num(r.installs), 'num');
@@ -584,7 +589,7 @@
     const g = svg.append('g').selectAll('g').data(data).join('g').attr('transform', (r) => `translate(${x0(r.d)},0)`);
     g.selectAll('rect').data((r) => chars.map((c) => ({c, v: r[c], d: r.d}))).join('rect')
       .attr('x', (p) => x1(p.c)).attr('width', x1.bandwidth()).attr('y', (p) => y(p.v)).attr('height', (p) => Math.max(0, y(0) - y(p.v)))
-      .attr('rx', 3).attr('fill', (p) => colorOf(p.c)).append('title').text((p) => `${p.d} ${p.c} ${num(p.v)}클릭`);
+      .attr('rx', 3).attr('fill', (p) => colorOf(p.c)).append('title').text((p) => `${p.d} ${dispOf(p.c)} ${num(p.v)}클릭`);
     svg.append('g').selectAll('text').data(days).join('text').attr('x', (d) => x0(d) + x0.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle')
       .attr('font-size', 11).attr('fill', 'var(--color-fg-muted)').text((d) => when(d));
   });
