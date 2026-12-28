@@ -1018,6 +1018,14 @@
   },
   {
    "date": "2026-12-16",
+   "character": "몽인턴",
+   "media_source": "Social_intern",
+   "channel": "채널 구분 전",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
    "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
@@ -1202,6 +1210,14 @@
   },
   {
    "date": "2026-12-17",
+   "character": "몽인턴",
+   "media_source": "Social_intern",
+   "channel": "채널 구분 전",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
    "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
@@ -1338,6 +1354,14 @@
   },
   {
    "date": "2026-12-21",
+   "character": "1분 몸 공부 대만",
+   "media_source": "Social_vari_super_nova_1212",
+   "channel": "인스타그램",
+   "clicks": 13,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
    "character": "1분 몸 공부 일본",
    "media_source": "Social_vari_ippun_karada",
    "channel": "유튜브",
@@ -1366,6 +1390,14 @@
    "media_source": "Social_vari_xiao_richang",
    "channel": "유튜브",
    "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "가볍게 하루 대만",
+   "media_source": "Social_vari_xiao.richang.tw",
+   "channel": "인스타그램",
+   "clicks": 7,
    "installs": 0
   },
   {
@@ -1418,6 +1450,14 @@
   },
   {
    "date": "2026-12-21",
+   "character": "매일 조금 건강 대만",
+   "media_source": "Social_vari_yangsheng.yixia",
+   "channel": "인스타그램",
+   "clicks": 7,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
    "character": "몸 신호 대만",
    "media_source": "Social_vari_body_xinhao",
    "channel": "유튜브",
@@ -1434,10 +1474,66 @@
   },
   {
    "date": "2026-12-21",
+   "character": "몽인턴",
+   "media_source": "Social_vari_ahealth_intern",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "몽인턴",
+   "media_source": "Social_intern",
+   "channel": "채널 구분 전",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "유튜브",
+   "clicks": 8,
+   "installs": 1
+  },
+  {
+   "date": "2026-12-21",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "인스타그램",
+   "clicks": 13,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
    "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "한 달 해 봤더니 대만",
+   "media_source": "Social_vari_tiaozhan_yigeyue",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "character": "한 달 해 봤더니 한국",
+   "media_source": "Social_vari_handal_haebwatni",
+   "channel": "유튜브",
+   "clicks": 2,
    "installs": 0
   },
   {
@@ -1458,6 +1554,22 @@
   },
   {
    "date": "2026-12-22",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_jiy_eon96",
+   "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "1분 몸 공부 한국",
+   "media_source": "Social_vari_jiy_eon0012",
+   "channel": "인스타그램",
+   "clicks": 7,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
    "character": "20대 홈트",
    "media_source": "Social_pretty_health",
    "channel": "유튜브",
@@ -1470,6 +1582,46 @@
    "media_source": "Social_pretty_health",
    "channel": "인스타그램",
    "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "가볍게 하루 일본",
+   "media_source": "Social_vari_gagagabc123",
+   "channel": "인스타그램",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "가볍게 하루 한국",
+   "media_source": "Social_vari_gagagabc1232026",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "건강 한입 대만",
+   "media_source": "Social_vari_marble.121252026",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "건강 한입 일본",
+   "media_source": "Social_vari_ma.rble426",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "건강 한입 한국",
+   "media_source": "Social_vari_hangreut_diet",
+   "channel": "인스타그램",
+   "clicks": 7,
    "installs": 0
   },
   {
@@ -1506,6 +1658,102 @@
   },
   {
    "date": "2026-12-22",
+   "character": "매일 조금 건강 일본",
+   "media_source": "Social_vari_imcodnjs12122026",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "몸 신호 대만",
+   "media_source": "Social_vari_roi51740",
+   "channel": "인스타그램",
+   "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "몸 신호 일본",
+   "media_source": "Social_vari_macho_n2026",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "몸 신호 한국",
+   "media_source": "Social_vari_macho_n9",
+   "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "유튜브",
+   "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "인스타그램",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 대만",
+   "media_source": "Social_vari_senior_rank_tw",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 대만",
+   "media_source": "Social_vari_senior_rank_tw",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 일본",
+   "media_source": "Social_vari_senior_rank_jp",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 일본",
+   "media_source": "Social_vari_senior_rank_jp",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 한국",
+   "media_source": "Social_vari_senior_rank_kr",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "시니어 건강 순위 한국",
+   "media_source": "Social_vari_senior_rank_kr",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
    "character": "의사샘 목·허리",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
@@ -1521,6 +1769,46 @@
    "installs": 0
   },
   {
+   "date": "2026-12-22",
+   "character": "한 달 해 봤더니 대만",
+   "media_source": "Social_vari_tiaozhan_yigeyue",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "한 달 해 봤더니 대만",
+   "media_source": "Social_vari_tiaozhan_yigeyue",
+   "channel": "인스타그램",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "character": "한 달 해 봤더니 한국",
+   "media_source": "Social_vari_handal_haebwatni",
+   "channel": "인스타그램",
+   "clicks": 8,
+   "installs": 0
+  },
+  {
    "date": "2026-12-23",
    "character": "1분 몸 공부 대만",
    "media_source": "Social_vari_yifen_body",
@@ -1533,6 +1821,14 @@
    "character": "1분 몸 공부 일본",
    "media_source": "Social_vari_ippun_karada",
    "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_jiy_eon96",
+   "channel": "인스타그램",
    "clicks": 1,
    "installs": 0
   },
@@ -1562,6 +1858,14 @@
   },
   {
    "date": "2026-12-23",
+   "character": "건강 한입 일본",
+   "media_source": "Social_vari_ma.rble426",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
    "character": "건강봇",
    "media_source": "Social_ahealth_bot",
    "channel": "인스타그램",
@@ -1582,6 +1886,46 @@
    "media_source": "Social_chunja",
    "channel": "틱톡",
    "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "한 달 해 봤더니 대만",
+   "media_source": "Social_vari_tiaozhan_yigeyue",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "유튜브",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "character": "한 달 해 봤더니 한국",
+   "media_source": "Social_vari_handal_haebwatni",
+   "channel": "유튜브",
+   "clicks": 1,
    "installs": 0
   },
   {
@@ -1606,6 +1950,14 @@
    "media_source": "Social_chunja",
    "channel": "틱톡",
    "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "character": "한 달 해 봤더니 일본",
+   "media_source": "Social_vari_ikkagetsu_yattemita",
+   "channel": "유튜브",
+   "clicks": 1,
    "installs": 0
   },
   {
@@ -1686,6 +2038,14 @@
    "media_source": "Social_ahealth_lover",
    "channel": "인스타그램",
    "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-27",
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "channel": "유튜브",
+   "clicks": 1,
    "installs": 0
   }
  ]
