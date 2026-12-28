@@ -171,9 +171,29 @@
     const span = `${md(o.start)}~${md(o.end)}`, span7 = `${md(o.d7)}~${md(o.end)}`;
     const tiles = `<div class="om-lk-grid om-lt-tiles">${tile('전체 설치', num(o.installs), '건', span)}${tile('최근 7일 설치', num(o.i7), '건', span7)}${tile('전체 링크 클릭', num(o.clicks), '회', span)}${tile('최근 7일 클릭', num(o.c7), '회', span7)}</div>`;
     const CH = ['인스타그램', '유튜브', '틱톡', '채널 구분 전'];
+    // 12/28 마블: 한·일·대가 이름표를 같이 쓰던 계정은 나라 표로. 캠페인 bio(지난 링크)=누른 사람 위치, bio_kr·jp·tw(12/28부터)=계정별.
+    const geoDetail = (name, gs, members) => {
+      const G = {'한국': 'KR', '일본': 'JP', '대만': 'TW'}, C = {'한국': 'bio_kr', '일본': 'bio_jp', '대만': 'bio_tw'};
+      const old = gs.filter((r) => !Object.values(C).includes(r.campaign)), neu = gs.filter((r) => Object.values(C).includes(r.campaign));
+      const td = (rs, f) => `<td class="num">${n0(d3.sum(rs, (r) => Number(r[f])))}</td>`;
+      const rows = Object.keys(G).map((k) => {
+        const c = members.find((m) => cty(m) === k);
+        const vs = (pv || []).filter((r) => r.character === c && r.total != null);
+        const lk = Object.entries(LINKMAP[c] || {}).filter(([ch, slug]) => slug && CH.includes(ch)).map(([ch, slug]) => `<a href="https://ahealth.onelink.me/0mmS${slug[0] === '?' ? '' : '/'}${slug}" target="_blank" rel="noopener">${ch === '인스타그램' ? '인스타' : ch} ↗</a>`).join(' ');
+        const o1 = old.filter((r) => r.geo === G[k]), n1 = neu.filter((r) => r.campaign === C[k]);
+        return `<tr><td>${k}</td><td class="num">${vs.length ? num(d3.sum(vs, (x) => x.total)) : '기록 없음'}</td>${td(o1, 'clicks')}${td(o1, 'installs')}${td(n1, 'clicks')}${td(n1, 'installs')}<td class="om-lt-lk">${lk}</td></tr>`;
+      });
+      const etc = old.filter((r) => !Object.values(G).includes(r.geo));
+      if (etc.length) rows.push(`<tr><td>그 외 나라</td><td></td>${td(etc, 'clicks')}${td(etc, 'installs')}<td></td><td></td><td></td></tr>`);
+      const us = d3.sum(etc.filter((r) => r.geo === 'US'), (r) => Number(r.clicks));
+      return `<table class="om-table om-lt-in"><thead><tr><th rowspan="2">나라</th><th rowspan="2" class="num">인스타·틱톡<br>프로필 방문</th><th colspan="2" class="num">지난 링크<br>(누른 사람 위치)</th><th colspan="2" class="num">12/28부터 새 링크<br>(계정별)</th><th rowspan="2">링크</th></tr><tr><th class="num">클릭</th><th class="num">설치</th><th class="num">클릭</th><th class="num">설치</th></tr></thead><tbody>${rows.join('')}</tbody></table>`
+        + `<p class="om-note">12/28 전에는 세 나라 링크가 한 이름표를 써서, 어느 계정에서 눌렀는지는 모르고 누른 사람의 위치만 알 수 있어요.${us ? ` 그 외 나라 중 미국 ${num(us)}번은 사람이 아니라 자동 확인 클릭으로 추정해요.` : ''}</p>`;
+    };
     const detail = (name) => {
       const ls = links.filter((r) => grp(r.character) === name);
       const members = Array.from(new Set([...Object.keys(LINKMAP), ...ls.map((r) => r.character)])).filter((c) => grp(c) === name);
+      const gs = (rowsOf('link_geo') || []).filter((r) => r.character === name);
+      if (gs.length) return geoDetail(name, gs, members);
       const order = {'': 0, '한국': 1, '일본': 2, '대만': 3};
       const shared = members.includes(name) && members.some((c) => cty(c));
       const rows = [];

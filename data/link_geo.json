@@ -1,0 +1,130 @@
+{
+ "rows": [
+  {
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "campaign": "bio",
+   "geo": "JP",
+   "clicks": 79,
+   "installs": 9,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "campaign": "bio",
+   "geo": "KR",
+   "clicks": 29,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "campaign": "bio",
+   "geo": "MO",
+   "clicks": 1,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "campaign": "bio",
+   "geo": "US",
+   "clicks": 95,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "의사샘 목·허리",
+   "media_source": "Social_bonetalk",
+   "campaign": "bio",
+   "geo": "JP",
+   "clicks": 1,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "의사샘 목·허리",
+   "media_source": "Social_bonetalk",
+   "campaign": "bio",
+   "geo": "KR",
+   "clicks": 23,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "의사샘 목·허리",
+   "media_source": "Social_bonetalk",
+   "campaign": "bio",
+   "geo": "US",
+   "clicks": 47,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "campaign": "bio",
+   "geo": "HK",
+   "clicks": 1,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "campaign": "bio",
+   "geo": "KR",
+   "clicks": 14,
+   "installs": 1,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "미자 할매",
+   "media_source": "Social_fit_mija82",
+   "campaign": "bio",
+   "geo": "US",
+   "clicks": 13,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "campaign": "bio",
+   "geo": "FR",
+   "clicks": 6,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "campaign": "bio",
+   "geo": "KR",
+   "clicks": 21,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "campaign": "bio",
+   "geo": "US",
+   "clicks": 35,
+   "installs": 0,
+   "updated": "2026-12-28"
+  },
+  {
+   "character": "20대 홈트",
+   "media_source": "Social_pretty_health",
+   "campaign": "bio",
+   "geo": "VN",
+   "clicks": 1,
+   "installs": 0,
+   "updated": "2026-12-28"
+  }
+ ]
+}

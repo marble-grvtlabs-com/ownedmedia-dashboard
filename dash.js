@@ -2,7 +2,7 @@
 // datasets: data/<이름>.json ({"rows": [...]}) 을 읽고, dash.calc 로 등록한 계산을 이어서 돌린 뒤
 // data-draw 가 붙은 요소를 다시 그린다.
 (function () {
-  const DATASETS = ['accounts', 'videos', 'links', 'profile_visits'];
+  const DATASETS = ['accounts', 'videos', 'links', 'profile_visits', 'link_geo'];
   const raw = {};
   const calcs = {};
   const cache = {};
