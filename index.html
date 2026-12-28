@@ -163,6 +163,20 @@
   #dash-root .om-ld-bar { height: 90px; width: 22px; display: flex; align-items: flex-end; background: var(--color-border-line); border-radius: 6px; overflow: hidden; }
   #dash-root .om-ld-bar i { display: block; width: 100%; background: #4a90e2; border-radius: 6px; }
   #dash-root .om-ld b { font-size: 14px; color: #1a7f37; min-height: 18px; }
+  #dash-root .om-lt-wrap { display: flex; flex-direction: column; gap: 16px; }
+  #dash-root .om-lk-grid.om-lt-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 760px) { #dash-root .om-lk-grid.om-lt-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  #dash-root .om-lt-row > td { padding-top: 14px; padding-bottom: 14px; }
+  #dash-root .om-table td.om-lt-key { font-size: 17px; font-weight: 800; }
+  #dash-root .om-zero { color: var(--color-fg-muted); font-weight: 500; opacity: .6; }
+  #dash-root .om-lt-btn { all: unset; cursor: pointer; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+  #dash-root .om-lt-btn:focus-visible { outline: 2px solid #0096FA; outline-offset: 3px; border-radius: 4px; }
+  #dash-root .om-lt-btn i { width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); opacity: .5; }
+  #dash-root .om-lt-btn[aria-expanded="true"] i { transform: rotate(45deg); }
+  #dash-root .om-lt-idle td { color: var(--color-fg-muted); }
+  #dash-root .om-lt-det > td { background: rgba(127,127,127,.07); padding: 4px 16px 12px 24px; }
+  #dash-root .om-lt-in td, #dash-root .om-lt-in th { padding: 8px 10px; font-size: 13px; }
+  #dash-root .om-lt-more > summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--color-fg-muted); padding: 8px 0 14px; }
   #dash-root .om-lk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 8px; }
   #dash-root .om-lk { background: var(--color-panel); border: .6px solid var(--color-border-line); border-radius: 16px; box-shadow: var(--om-shadow); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   #dash-root .om-lk.old { background: none; box-shadow: none; border-style: dashed; }
@@ -1448,298 +1462,11 @@
 
   <div class="om-page" data-page="links" id="p-links" hidden>
     <p class="om-obj"><span>프로필 방문과 소개 링크로 들어온 사람</span></p>
-    <p class="om-kr-def">유튜브·인스타·틱톡 소개란의 에이헬스 다운로드 링크를 누른 수(클릭)와 그 링크로 앱을 깐 수(설치)예요. 앱스플라이어 기준이고, 11/16부터 채널마다 링크를 따로 걸었어요. 링크 주소를 누르면 그 링크가 열려요. 「링크 없음」은 아직 원링크를 만들지 않은 칸이에요. 건강봇·뼈톡·냉미남·뇌해설은 한·일·대 링크 클릭이 앱스플라이어에서 한 매체로 잡혀 묶음 합계 칸에 보여요. 설치는 링크를 누른 뒤 앱을 깔고 처음 연 경우만 세요. 프로필 방문은 인스타그램 모든 계정을 11/23부터 API로 읽어요.</p>
 <div data-draw="linksum" data-source="link_sum"></div>
-    <p class="om-section-label" style="margin-top:24px">계정별 자세히 (프로필 방문·링크마다)</p>
 <!--GROUPS:lkcols-->
-    <section class="om-col" data-ci="0">
-      <div class="om-col-head"><h2>김춘자</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=김춘자">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=김춘자">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="김춘자"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="김춘자"></div>
-    </section>
-    <section class="om-col" data-ci="2">
-      <div class="om-col-head"><h2>김태식</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=김태식">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=김태식">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="김태식"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="김태식"></div>
-    </section>
-    <section class="om-col" data-ci="3">
-      <div class="om-col-head"><h2>건강봇 (한·일·대 합계)</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=건강봇">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=건강봇">—</b></span></div>
-      <p class="om-note" style="margin:0">원링크 클릭·설치는 한·일·대가 같은 매체로 잡혀 나라별로 나눌 수 없어 합계로 보여요. 링크 주소는 한국 링크예요.</p>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="건강봇"></div>
-    </section>
-    <section class="om-col" data-ci="3">
-      <div class="om-col-head"><h2>건강봇 한국</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강봇 한국"></div>
-    </section>
-    <section class="om-col" data-ci="4">
-      <div class="om-col-head"><h2>건강봇 일본</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강봇 일본"></div>
-    </section>
-    <section class="om-col" data-ci="5">
-      <div class="om-col-head"><h2>건강봇 대만</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강봇 대만"></div>
-    </section>
-    <section class="om-col" data-ci="6">
-      <div class="om-col-head"><h2>의사샘 목·허리 (한·일·대 합계)</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=의사샘 목·허리">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=의사샘 목·허리">—</b></span></div>
-      <p class="om-note" style="margin:0">원링크 클릭·설치는 한·일·대가 같은 매체로 잡혀 나라별로 나눌 수 없어 합계로 보여요. 링크 주소는 한국 링크예요.</p>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="의사샘 목·허리"></div>
-    </section>
-    <section class="om-col" data-ci="6">
-      <div class="om-col-head"><h2>의사샘 목·허리 한국</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뼈톡 한국"></div>
-    </section>
-    <section class="om-col" data-ci="7">
-      <div class="om-col-head"><h2>의사샘 목·허리 일본</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뼈톡 일본"></div>
-    </section>
-    <section class="om-col" data-ci="8">
-      <div class="om-col-head"><h2>의사샘 목·허리 대만</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뼈톡 대만"></div>
-    </section>
-    <section class="om-col" data-ci="9">
-      <div class="om-col-head"><h2>20대 홈트 (한·일·대 합계)</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=20대 홈트">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=20대 홈트">—</b></span></div>
-      <p class="om-note" style="margin:0">원링크 클릭·설치는 한·일·대가 같은 매체로 잡혀 나라별로 나눌 수 없어 합계로 보여요. 링크 주소는 한국 링크예요.</p>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="20대 홈트"></div>
-    </section>
-    <section class="om-col" data-ci="9">
-      <div class="om-col-head"><h2>20대 홈트 한국</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뇌해설 한국"></div>
-    </section>
-    <section class="om-col" data-ci="10">
-      <div class="om-col-head"><h2>20대 홈트 일본</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뇌해설 일본"></div>
-    </section>
-    <section class="om-col" data-ci="11">
-      <div class="om-col-head"><h2>20대 홈트 대만</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="뇌해설 대만"></div>
-    </section>
-    <section class="om-col" data-ci="12">
-      <div class="om-col-head"><h2>미자 할매 (한·일·대 합계)</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=미자 할매">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=미자 할매">—</b></span></div>
-      <p class="om-note" style="margin:0">원링크 클릭·설치는 한·일·대가 같은 매체로 잡혀 나라별로 나눌 수 없어 합계로 보여요. 링크 주소는 한국 링크예요.</p>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="미자 할매"></div>
-    </section>
-    <section class="om-col" data-ci="12">
-      <div class="om-col-head"><h2>미자 할매 한국</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="미자 할매 한국"></div>
-    </section>
-    <section class="om-col" data-ci="13">
-      <div class="om-col-head"><h2>미자 할매 일본</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="미자 할매 일본"></div>
-    </section>
-    <section class="om-col" data-ci="14">
-      <div class="om-col-head"><h2>미자 할매 대만</h2></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="미자 할매 대만"></div>
-    </section>
-    <section class="om-col" data-ci="15">
-      <div class="om-col-head"><h2>1분 호흡 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=1분 몸 공부 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=1분 몸 공부 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="1분 몸 공부 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="1분 몸 공부 한국"></div>
-    </section>
-    <section class="om-col" data-ci="16">
-      <div class="om-col-head"><h2>1분 호흡 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=1분 몸 공부 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=1분 몸 공부 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="1분 몸 공부 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="1분 몸 공부 일본"></div>
-    </section>
-    <section class="om-col" data-ci="17">
-      <div class="om-col-head"><h2>1분 호흡 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=1분 몸 공부 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=1분 몸 공부 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="1분 몸 공부 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="1분 몸 공부 대만"></div>
-    </section>
-    <section class="om-col" data-ci="18">
-      <div class="om-col-head"><h2>다이어트 요리 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=건강 한입 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=건강 한입 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강 한입 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="건강 한입 한국"></div>
-    </section>
-    <section class="om-col" data-ci="19">
-      <div class="om-col-head"><h2>다이어트 요리 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=건강 한입 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=건강 한입 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강 한입 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="건강 한입 일본"></div>
-    </section>
-    <section class="om-col" data-ci="20">
-      <div class="om-col-head"><h2>다이어트 요리 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=건강 한입 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=건강 한입 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="건강 한입 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="건강 한입 대만"></div>
-    </section>
-    <section class="om-col" data-ci="21">
-      <div class="om-col-head"><h2>30일 챌린지 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=가볍게 하루 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=가볍게 하루 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="가볍게 하루 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="가볍게 하루 한국"></div>
-    </section>
-    <section class="om-col" data-ci="22">
-      <div class="om-col-head"><h2>30일 챌린지 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=가볍게 하루 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=가볍게 하루 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="가볍게 하루 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="가볍게 하루 일본"></div>
-    </section>
-    <section class="om-col" data-ci="23">
-      <div class="om-col-head"><h2>30일 챌린지 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=가볍게 하루 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=가볍게 하루 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="가볍게 하루 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="가볍게 하루 대만"></div>
-    </section>
-    <section class="om-col" data-ci="24">
-      <div class="om-col-head"><h2>30일 챌린지 2 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=한 달 해 봤더니 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=한 달 해 봤더니 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="한 달 해 봤더니 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="한 달 해 봤더니 한국"></div>
-    </section>
-    <section class="om-col" data-ci="25">
-      <div class="om-col-head"><h2>30일 챌린지 2 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=한 달 해 봤더니 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=한 달 해 봤더니 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="한 달 해 봤더니 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="한 달 해 봤더니 일본"></div>
-    </section>
-    <section class="om-col" data-ci="26">
-      <div class="om-col-head"><h2>30일 챌린지 2 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=한 달 해 봤더니 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=한 달 해 봤더니 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="한 달 해 봤더니 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="한 달 해 봤더니 대만"></div>
-    </section>
-    <section class="om-col" data-ci="27">
-      <div class="om-col-head"><h2>시니어 순위 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=시니어 건강 순위 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=시니어 건강 순위 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="시니어 건강 순위 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="시니어 건강 순위 한국"></div>
-    </section>
-    <section class="om-col" data-ci="28">
-      <div class="om-col-head"><h2>시니어 순위 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=시니어 건강 순위 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=시니어 건강 순위 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="시니어 건강 순위 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="시니어 건강 순위 일본"></div>
-    </section>
-    <section class="om-col" data-ci="29">
-      <div class="om-col-head"><h2>시니어 순위 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=시니어 건강 순위 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=시니어 건강 순위 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="시니어 건강 순위 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="시니어 건강 순위 대만"></div>
-    </section>
-    <section class="om-col" data-ci="30">
-      <div class="om-col-head"><h2>옛 뇌해설 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뇌해설 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뇌해설 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뇌해설 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뇌해설 한국"></div>
-    </section>
-    <section class="om-col" data-ci="31">
-      <div class="om-col-head"><h2>옛 뇌해설 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뇌해설 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뇌해설 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뇌해설 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뇌해설 일본"></div>
-    </section>
-    <section class="om-col" data-ci="32">
-      <div class="om-col-head"><h2>옛 뇌해설 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뇌해설 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뇌해설 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뇌해설 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뇌해설 대만"></div>
-    </section>
-    <section class="om-col" data-ci="33">
-      <div class="om-col-head"><h2>옛 뼈톡 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뼈톡 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뼈톡 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뼈톡 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뼈톡 한국"></div>
-    </section>
-    <section class="om-col" data-ci="34">
-      <div class="om-col-head"><h2>옛 뼈톡 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뼈톡 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뼈톡 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뼈톡 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뼈톡 일본"></div>
-    </section>
-    <section class="om-col" data-ci="35">
-      <div class="om-col-head"><h2>옛 뼈톡 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 뼈톡 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 뼈톡 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 뼈톡 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 뼈톡 대만"></div>
-    </section>
-    <section class="om-col" data-ci="36">
-      <div class="om-col-head"><h2>옛 냉미남 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 냉미남 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 냉미남 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 냉미남 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 냉미남 한국"></div>
-    </section>
-    <section class="om-col" data-ci="37">
-      <div class="om-col-head"><h2>옛 냉미남 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 냉미남 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 냉미남 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 냉미남 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 냉미남 일본"></div>
-    </section>
-    <section class="om-col" data-ci="38">
-      <div class="om-col-head"><h2>옛 냉미남 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 냉미남 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 냉미남 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 냉미남 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 냉미남 대만"></div>
-    </section>
-    <section class="om-col" data-ci="39">
-      <div class="om-col-head"><h2>옛 베리 한국</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 베리 한국">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 베리 한국">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 베리 한국"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 베리 한국"></div>
-    </section>
-    <section class="om-col" data-ci="40">
-      <div class="om-col-head"><h2>옛 베리 일본</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 베리 일본">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 베리 일본">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 베리 일본"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 베리 일본"></div>
-    </section>
-    <section class="om-col" data-ci="41">
-      <div class="om-col-head"><h2>옛 베리 대만</h2><span>누적 클릭 <b data-draw="v" data-source="link_char" data-field="clicks" data-where="character=옛 베리 대만">—</b> · 설치 <b data-draw="v" data-source="link_char" data-field="installs" data-where="character=옛 베리 대만">—</b></span></div>
-      <p class="om-section-label" style="margin:4px 0 0">프로필 방문</p>
-      <div class="om-lk-grid" data-draw="visits" data-source="visit_latest" data-character="옛 베리 대만"></div>
-      <p class="om-section-label" style="margin:8px 0 0">소개 링크 클릭·설치</p>
-      <div class="om-lk-grid" data-draw="links" data-source="link_totals" data-character="옛 베리 대만"></div>
-    </section>
+
 <!--/GROUPS:lkcols-->
+    <details class="om-lt-more"><summary>날짜별 클릭 기록과 숫자 설명 보기</summary>
     <section class="om-card">
       <div class="om-card-head"><h2 class="om-card-title">날짜별 클릭·설치</h2></div>
       <div class="om-epchart" data-draw="linkchart" data-source="links"></div>
@@ -1750,13 +1477,15 @@
         </table>
       </div>
     </section>
+    <p class="om-method">클릭은 소개란의 에이헬스 링크를 누른 수, 설치는 그 링크로 앱을 깔고 처음 연 수예요(앱스플라이어). 프로필 방문은 인스타·틱톡만 나오고, 유튜브는 숫자를 주지 않아요. 틱톡 방문은 로그인된 계정만 읽혀서 날짜가 조금 늦을 수 있어요.</p>
     <p class="om-method">날짜는 앱스플라이어 기준(UTC)이라 한국 시간보다 9시간 늦게 하루가 바뀌어요. 클릭은 같은 사람이 여러 번 눌러도 다 세고, 설치는 링크를 누른 뒤 7일 안에 처음 연 경우예요. 앱스플라이어 숫자는 몇 시간 늦게 들어와서 다음 수집 때 늘 수 있어요. 「채널 구분 전」은 채널을 나누기 전 캐릭터 공용 링크(chunja·taesik)로 들어온 수예요. 11/10~11/12 클릭에는 링크를 만들고 시험하느라 우리가 직접 누른 것이 섞여 있어요(표에 「시험 포함」).<br>프로필 방문: 틱톡은 틱톡 스튜디오의 날짜별 프로필 조회 수(2~3일 늦게 확정돼요), 인스타그램은 계정 인사이트 「최근 90일」 프로필 방문(계정을 연 10/28부터 누적과 같아요)과 외부 링크 누름이에요. 유튜브는 프로필 방문 수를 제공하지 않아요.</p>
+    </details>
   </div>
 
   <p class="om-method" id="method">매일 9·15·21시에 로그인된 Chrome으로 각 계정 화면을 읽어 기록해요. 유튜브는 영상 페이지의 정확한 조회수, 인스타그램과 틱톡은 프로필에 보이는 재생 수예요. 그 시간에 맥이 꺼져 있으면 그날 기록은 빠져요.</p>
 </div>
 </div>
-<script src="app.js?v=12281212"></script>
+<script src="app.js?v=12281214"></script>
 <script>dash.start();</script>
 </body>
 </html>

@@ -148,24 +148,76 @@
       return [{start: days[0] || '', end, d7, clicks: s(links, 'clicks'), installs: s(links, 'installs'), c7: s(recent, 'clicks'), i7: s(recent, 'installs'), by, daily}];
     },
   });
+  // 12/28 마블 「한번에 안 들어오거든, 깔끔하게」: 계정 하나 = 한 줄, 누르면 나라·채널별이 펼쳐짐. 쉬는 계정은 맨 아래 한 줄로 접음.
+  const lkOpen = new Set();
   dash.draw('linksum', (el) => {
-    const rows = rowsOf('link_sum');
-    if (!rows || !rows.length) { el.replaceChildren(); return; }
-    const o = rows[0];
+    const sums = rowsOf('link_sum'), links = rowsOf('links'), pv = rowsOf('visit_latest');
+    if (!sums || !sums.length || !links) { el.replaceChildren(); return; }
+    const o = sums[0];
     const md = (d) => d ? Number(d.slice(5, 7)) + '/' + Number(d.slice(8, 10)) : '—';
-    const tile = (lab, big, sub) => `<div class="om-lk"><div class="om-lk-name">${lab}</div><div class="om-lk-big">${big}</div><div class="om-acct-meta">${sub}</div></div>`;
-    const tiles = `<div class="om-lk-grid">${tile('전체 설치', num(o.installs) + '<small>명</small>', `${md(o.start)}~${md(o.end)}`)}`
-      + `${tile('최근 7일 설치', num(o.i7) + '<small>명</small>', `${md(o.d7)}~${md(o.end)}`)}`
-      + `${tile('설치 나온 계정', num(o.by.filter((r) => r.installs > 0).length) + '<small>개</small>', `링크 건 계정 ${num(o.by.length)}개 중`)}</div>`;
-    const tr = o.by.map((r) => `<tr${r.installs ? '' : ' class="om-archived"'}><td><b>${r.name}</b></td><td class="num"><b>${num(r.installs)}</b></td><td class="num">${num(r.i7)}</td><td class="num">${md(r.last_install)}</td></tr>`).join('');
-    const table = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">계정별 설치 (많은 순)</h2></div>`
-      + `<p class="om-note">설치 = 소개 링크를 누르고 앱을 깔아 처음 연 사람(앱스플라이어). 한·일·대가 링크 하나를 같이 쓰는 묶음은 합계예요.</p>`
-      + `<div class="om-scroll"><table class="om-table"><thead><tr><th>계정</th><th class="num">설치</th><th class="num">최근 7일</th><th class="num">마지막 설치</th></tr></thead><tbody>${tr}</tbody></table></div></section>`;
+    const n0 = (v) => v ? num(v) : '<span class="om-zero">0</span>';
+    const grp = (c) => GROUPOF[c] || c;
+    const cty = (c) => (/ (한국|일본|대만)$/.exec(c) || [])[1] || '';
+    const rest = (name) => name.endsWith('(숨김)') || name === '김태식' || name === '몽인턴';
+    const visits = (name) => (pv || []).filter((r) => grp(r.character) === name && r.total != null);
+    const names = Array.from(new Set([...o.by.map((r) => r.name), ...Object.values(GROUPOF).filter((n) => !n.startsWith('옛 '))]));
+    const acc = names.map((name) => {
+      const r = o.by.find((x) => x.name === name) || {name, clicks: 0, installs: 0, c7: 0, i7: 0, last_install: null};
+      const vs = visits(name);
+      return {...r, visits: vs.length ? d3.sum(vs, (x) => x.total) : null};
+    }).sort((x, y) => y.installs - x.installs || y.clicks - x.clicks);
+    const live = acc.filter((r) => !rest(r.name)), idle = acc.filter((r) => rest(r.name));
+    const tile = (lab, big, unit, sub) => `<div class="om-lk"><div class="om-lk-name">${lab}</div><div class="om-lk-big">${big}<small>${unit}</small></div><div class="om-acct-meta">${sub}</div></div>`;
+    const span = `${md(o.start)}~${md(o.end)}`, span7 = `${md(o.d7)}~${md(o.end)}`;
+    const tiles = `<div class="om-lk-grid om-lt-tiles">${tile('전체 설치', num(o.installs), '건', span)}${tile('최근 7일 설치', num(o.i7), '건', span7)}${tile('전체 링크 클릭', num(o.clicks), '회', span)}${tile('최근 7일 클릭', num(o.c7), '회', span7)}</div>`;
+    const CH = ['인스타그램', '유튜브', '틱톡', '채널 구분 전'];
+    const detail = (name) => {
+      const ls = links.filter((r) => grp(r.character) === name);
+      const members = Array.from(new Set([...Object.keys(LINKMAP), ...ls.map((r) => r.character)])).filter((c) => grp(c) === name);
+      const order = {'': 0, '한국': 1, '일본': 2, '대만': 3};
+      const shared = members.includes(name) && members.some((c) => cty(c));
+      const rows = [];
+      for (const c of members.sort((x, y) => order[cty(x)] - order[cty(y)])) for (const ch of CH) {
+        const rs = ls.filter((r) => r.character === c && r.channel === ch);
+        const v = (pv || []).find((r) => r.character === c && r.platform === ch && r.total != null);
+        const isSum = shared && c === name;
+        const slug = isSum ? null : (LINKMAP[c] || {})[ch];
+        if (!rs.length && !v && !slug) continue;
+        const noSplit = shared && !isSum;
+        if (noSplit && !v) continue; // 클릭·설치도 방문도 없는 줄은 빼서 짧게
+        const url = slug ? 'https://ahealth.onelink.me/0mmS' + (slug[0] === '?' ? '' : '/') + slug : '';
+        rows.push(`<tr><td>${isSum ? '한·일·대 합계' : cty(c) || '전체'}</td><td>${ch === '채널 구분 전' ? '옛 공용 링크' : ch}</td>`
+          + `<td class="num">${v && !isSum ? num(v.total) : '—'}</td>`
+          + `<td class="num">${noSplit ? '—' : n0(d3.sum(rs, (r) => Number(r.clicks)))}</td><td class="num">${noSplit ? '—' : n0(d3.sum(rs, (r) => Number(r.installs)))}</td>`
+          + `<td>${url ? `<a href="${url}" target="_blank" rel="noopener">열기 ↗</a>` : ''}</td></tr>`);
+      }
+      const why = shared ? '<p class="om-note">세 나라가 링크 집계를 같이 써서 클릭·설치는 합계로만 나와요.</p>' : '';
+      return `<table class="om-table om-lt-in"><thead><tr><th>나라</th><th>채널</th><th class="num">프로필 방문</th><th class="num">클릭</th><th class="num">설치</th><th>링크</th></tr></thead><tbody>${rows.join('')}</tbody></table>${why}`;
+    };
+    const line = (r) => {
+      const on = lkOpen.has(r.name), nm = r.name.replace(' (숨김)', '');
+      return `<tr class="om-lt-row"><td><button type="button" class="om-lt-btn" data-acc="${r.name}" aria-expanded="${on}"><i></i>${nm}</button></td>`
+        + `<td class="num om-lt-key">${n0(r.installs)}</td><td class="num">${n0(r.i7)}</td><td class="num">${n0(r.clicks)}</td><td class="num">${n0(r.c7)}</td>`
+        + `<td class="num">${r.visits == null ? '—' : n0(r.visits)}</td><td class="num">${md(r.last_install)}</td></tr>`
+        + (on ? `<tr class="om-lt-det"><td colspan="7">${detail(r.name)}</td></tr>` : '');
+    };
+    const idleOn = lkOpen.has('__idle');
+    const add = (f) => d3.sum(idle, (r) => r[f] || 0);
+    const idleLine = idle.length ? `<tr class="om-lt-row om-lt-idle"><td><button type="button" class="om-lt-btn" data-acc="__idle" aria-expanded="${idleOn}"><i></i>쉬는 계정 ${idle.length}개</button></td>`
+      + `<td class="num om-lt-key">${n0(add('installs'))}</td><td class="num">${n0(add('i7'))}</td><td class="num">${n0(add('clicks'))}</td><td class="num">${n0(add('c7'))}</td><td class="num">${n0(add('visits'))}</td><td class="num">—</td></tr>` + (idleOn ? idle.map(line).join('') : '') : '';
+    const table = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">계정별 링크 유입</h2></div><p class="om-note">설치 많은 순이에요. 계정 이름을 누르면 나라·채널별로 펼쳐져요.</p>`
+      + `<div class="om-scroll"><table class="om-table om-lt"><thead><tr><th>계정</th><th class="num">설치</th><th class="num">최근 7일 설치</th><th class="num">클릭</th><th class="num">최근 7일 클릭</th><th class="num">프로필 방문</th><th class="num">마지막 설치</th></tr></thead><tbody>${live.map(line).join('')}${idleLine}</tbody></table></div></section>`;
     const mx = d3.max(o.daily, (r) => r.installs) || 1;
     const bars = o.daily.map((r) => `<div class="om-ld"><b>${r.installs ? num(r.installs) : ''}</b><div class="om-ld-bar"><i style="height:${Math.round(r.installs / mx * 100)}%"></i></div><span>${md(r.date)}</span></div>`).join('');
-    const daily = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">날짜별 설치 (최근 14일)</h2></div>`
-      + `<p class="om-note">앱스플라이어 숫자는 하루쯤 늦게 들어와요.</p><div class="om-ld-row">${bars}</div></section>`;
-    el.innerHTML = tiles + table + daily;
+    const daily = `<section class="om-card"><div class="om-card-head"><h2 class="om-card-title">날짜별 설치 (최근 14일)</h2></div><div class="om-ld-row">${bars}</div></section>`;
+    el.innerHTML = `<div class="om-lt-wrap">${tiles}${table}${daily}</div>`;
+    el.querySelectorAll('.om-lt-btn').forEach((x) => x.addEventListener('click', () => {
+      const k = x.dataset.acc;
+      if (lkOpen.has(k)) lkOpen.delete(k); else lkOpen.add(k);
+      dash.draw('linksum');
+      const again = Array.from(el.querySelectorAll('.om-lt-btn')).find((y) => y.dataset.acc === k);
+      if (again) again.focus({preventScroll: true});
+    }));
   });
 
   dash.calc('link_char', {
