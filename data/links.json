@@ -2050,10 +2050,26 @@
   },
   {
    "date": "2026-12-28",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_jiy_eon96",
+   "channel": "인스타그램",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-28",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-28",
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
-   "clicks": 2,
+   "clicks": 4,
    "installs": 0
   },
   {

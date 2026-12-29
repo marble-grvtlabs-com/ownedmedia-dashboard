@@ -7,7 +7,7 @@
    "geo": "JP",
    "clicks": 79,
    "installs": 9,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "건강봇",
@@ -16,7 +16,7 @@
    "geo": "KR",
    "clicks": 29,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "건강봇",
@@ -25,7 +25,7 @@
    "geo": "MO",
    "clicks": 1,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "건강봇",
@@ -34,7 +34,16 @@
    "geo": "US",
    "clicks": 95,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
+  },
+  {
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "campaign": "bio_jp",
+   "geo": "JP",
+   "clicks": 1,
+   "installs": 0,
+   "updated": "2026-12-29"
   },
   {
    "character": "의사샘 목·허리",
@@ -43,7 +52,7 @@
    "geo": "JP",
    "clicks": 1,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "의사샘 목·허리",
@@ -52,7 +61,7 @@
    "geo": "KR",
    "clicks": 24,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "의사샘 목·허리",
@@ -61,7 +70,7 @@
    "geo": "US",
    "clicks": 47,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "미자 할매",
@@ -70,7 +79,7 @@
    "geo": "HK",
    "clicks": 1,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "미자 할매",
@@ -79,7 +88,7 @@
    "geo": "KR",
    "clicks": 14,
    "installs": 1,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "미자 할매",
@@ -88,7 +97,7 @@
    "geo": "US",
    "clicks": 13,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "미자 할매",
@@ -97,7 +106,7 @@
    "geo": "JP",
    "clicks": 1,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "20대 홈트",
@@ -106,7 +115,7 @@
    "geo": "FR",
    "clicks": 6,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "20대 홈트",
@@ -115,7 +124,7 @@
    "geo": "KR",
    "clicks": 21,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "20대 홈트",
@@ -124,7 +133,7 @@
    "geo": "US",
    "clicks": 35,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "character": "20대 홈트",
@@ -133,7 +142,7 @@
    "geo": "VN",
    "clicks": 1,
    "installs": 0,
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   }
  ]
 }
